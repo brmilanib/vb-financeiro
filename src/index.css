@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-feature-settings: 'ss01', 'cv11'; }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  .num {
+    @apply font-mono tabular-nums tracking-tight;
+  }
+  .rule {
+    @apply border-t border-rule;
+  }
+  .card {
+    @apply bg-white border border-rule rounded-none p-6;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 text-sm font-medium border border-ink bg-ink text-paper hover:bg-ink/85 transition-colors;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-4 py-2 text-sm font-medium border border-rule text-ink hover:bg-rule/40 transition-colors;
+  }
+  .eyebrow {
+    @apply text-[10px] font-medium uppercase tracking-[0.18em] text-muted;
+  }
+  .display {
+    @apply font-display font-normal tracking-tightest;
+  }
+}
+
+/* Scrollbar minimalista */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d5d3cd; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #b4b2ab; }
